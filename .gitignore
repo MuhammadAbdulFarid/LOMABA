@@ -1,0 +1,10 @@
+# Local environment files, including differently cased variants
+.[eE][nN][vV]*
+
+# Dependencies and build outputs
+node_modules/
+.next/
+/out/
+/dist/
+/build/
+*.tsbuildinfo
